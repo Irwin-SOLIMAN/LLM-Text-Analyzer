@@ -38,12 +38,31 @@ docker compose up -d --build
 
 Exemple de JSON
 
-````{
-  "text": "Le texte à analyser...",
+```
+{
+  "model": "medium",
+  "text": "Patient présente une douleur abdominale modérée depuis ce matin. Température légèrement élevée à 38,1°C. Demande de l’eau et se plaint de nausées. A reçu 1 comprimé de paracétamol à 8h ainsi que du la morphine à 15h00. Mobilité réduite, marche difficile. Signes vitaux stables sinon. Informer le médecin si aggravation. Besoin de changer le pansement au genou droit demain matin. Tension à 135 85",
   "schema": {
-    "champ1": "",
-    "champ2": ""
+    "patient_status": {
+      "pain": "",
+      "location": "",
+      "vital_signs": {
+        "temperature": null,
+        "blood_pressure": null,
+        "heart_rate": null
+      },
+      "mobility": ""
+    },
+    "symptoms": [],
+    "medication_administered": [
+      {
+        "name": "",
+        "dose": "",
+        "time": ""
+      }
+    ],
+    "requests": [],
+    "instructions": []
   }
-}```
-
-````
+}
+```

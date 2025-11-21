@@ -9,7 +9,7 @@ services:
     restart: unless-stopped
 
   api:
-    build: ./fastapi-app
+    build: ./app
     container_name: fastapi-ollama
     ports:
       - "8000:8000"

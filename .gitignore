@@ -1,1 +1,4 @@
 ollama/models/
+ollama/**/*.pub
+ollama/**/*.pem
+ollama/**/id_ed25519*
